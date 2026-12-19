@@ -1,0 +1,14 @@
+### 책 등록
+POST http://localhost:8080/books
+Content-Type: application/json
+
+{
+    "title": "자바의 정석",
+    "author": "남궁성"
+}
+
+### 단건 조회
+GET http://localhost:8080/books/1
+
+### 전체 조회
+GET http://localhost:8080/books
